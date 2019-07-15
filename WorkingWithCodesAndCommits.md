@@ -9,13 +9,15 @@
 
 작업 유형에 따라 다음과 같이 분기합니다.
 
-- 일반적인 기능 작업 브랜치 -> feature 브랜치 : develop 에서 `feature/(작업 이름)` 형식의 이름으로 분기
+- 일반적인 기능 작업 브랜치
+  - feature 브랜치 : develop 에서 `feature/(작업 이름)` 형식의 이름으로 분기
 ```bash
 git checkout develop
 git checkout -b feature/timetable
 ```
 
-- 버그 수정 브랜치 -> hotfix 브랜치 : master 에서 `hotfix/(작업 이름)` 형식의 이름으로 분기
+- 버그 수정 브랜치
+  - hotfix 브랜치 : master 에서 `hotfix/(작업 이름)` 형식의 이름으로 분기
 ```
 git checkout master
 git checkout -b hotfix/neterr
