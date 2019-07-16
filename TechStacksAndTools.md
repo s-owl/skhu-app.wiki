@@ -28,3 +28,5 @@ SKHU's 모바일 앱은 [React Native](https://facebook.github.io/react-native/)
 - [Expo CLI](https://docs.expo.io/versions/v33.0.0/workflow/expo-cli/) - 프로젝트 실행, 빌드, 디버깅, 배포 등에 사용됩니다. 앱 빌드 시 Expo 에서 제공하는 빌드 서비스를 이용하며, OTA 배포시 Expo 서버를 이용합니다.
 - [ES Lint](https://eslint.org/) - 코드 스타일 통일과 문법 오류 검사 등에 사용됩니다.
 - [Visual Studio Code](https://code.visualstudio.com/) - Microsoft 의 오픈소스 코드 편집기 입니다. 가볍고 확장하기 좋아서 권장 드리는 편집기이며. 다른 코드 편집기를 사용하셔도 무방합니다.
+- CLI(Command Line Interface) 
+  - 명령행 인터페이스. 까만 화면에 흰 글씨나 알록달록한 글씨만 가득한 그 화면. 명령어를 키보드로 쳐서 작업을 수행하는 그 화면 입니다. 생각보다 쓸 일이 많습니다. Bash 든, Zsh 든, Fish 든, PowerShell 이든, Cmd 이든... 상관 없습니다. 명령행 기본적인것은 쓸줄 아셨으면 합니다.
