@@ -29,3 +29,6 @@ Pull Requests 탭에서 `New pull request` 를 눌러 작성을 시작합니다.
 - Reviewers
   - Pull Request 를 리뷰할 사람을 선택합니다. **본인이 아닌** 최소 1명 이상의 리뷰어를 선택하세요.
   - 프로젝트에 실질적으로 활발하게 커밋하는 사람으로 선택하세요.
+
+## Pull Request 리뷰하기
+리뷰어로 지정 되었다면, Pull Request 를 승인하고 병합하기 전, 문제가 있지는 않은지 꼼꼼히 검토합니다.
