@@ -6,4 +6,5 @@
 - [개발환경 구성](ConfigureDevEnv)
 - [전반적인 개발 흐름](DevFlow)
 - [코드 작성하고 커밋 생성하기](WorkingWithCodesAndCommits)
+- [Pull Request 열기/리뷰하기](OpeningAndReviewingPullRequests)
 - [업데이트 배포](DeployUpdates)
